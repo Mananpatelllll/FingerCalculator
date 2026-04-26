@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Finger Calculator (Addition, Multiplication, More)</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+
+<body>
+    <!-- Webcam video for capturing hand movements -->
+    <video id="webcam" width="640" height="480" autoplay muted playsinline></video>
+    
+    <!-- Canvas to display hand landmarks -->
+    <canvas id="canvas" width="640" height="480"></canvas>
+    
+    <!-- Result section to display finger count and calculations -->
+    <div id="result">Waiting...</div>
+
+    <!-- MediaPipe Hands -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+    
+    <!-- Drawing utilities -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+    
+    <!-- Camera utilities -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+    
+    <!-- Your main JS file -->
+    <script src="script.js"></script>
+</body>
+</html>
